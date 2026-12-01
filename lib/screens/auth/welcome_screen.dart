@@ -20,7 +20,7 @@ class WelcomeScreen extends StatelessWidget {
               Image.asset(
                 'assets/brand/logo/Happy Bee Logo_Transparent (3).png',
                 height: 180,
-                errorBuilder: (_, __, ___) => const Icon(
+                errorBuilder: (_, _, _) => const Icon(
                   Icons.emoji_nature,
                   size: 120,
                   color: AppColors.darkBrown,

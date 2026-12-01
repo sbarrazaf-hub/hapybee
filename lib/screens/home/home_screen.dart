@@ -56,7 +56,7 @@ class HomeScreen extends StatelessWidget {
                     Image.asset(
                       'assets/brand/logo/2021- Round Logo 02.png',
                       height: 130,
-                      errorBuilder: (_, __, ___) => const Icon(
+                      errorBuilder: (_, _, _) => const Icon(
                         Icons.child_care,
                         size: 90,
                         color: AppColors.goldenHoney,
@@ -149,7 +149,7 @@ class HomeScreen extends StatelessWidget {
                 Image.asset(
                   'assets/brand/logo/Happy Bee Logo_Transparent (3).png',
                   height: 150,
-                  errorBuilder: (_, __, ___) => const Icon(
+                  errorBuilder: (_, _, _) => const Icon(
                     Icons.emoji_nature,
                     size: 110,
                     color: AppColors.goldenHoney,
