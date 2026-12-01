@@ -59,10 +59,9 @@ class FirestoreService {
 
   // Obtener historial de sesiones del apoderado
   Stream<QuerySnapshot<Map<String, dynamic>>> getSessionsStream() {
-    return _db
-        .collection('brushing_sessions')
-        .where('parentUid', isEqualTo: _uid)
-        .orderBy('completedAt', descending: true)
-        .snapshots();
-  }
+  return _db
+      .collection('brushing_sessions')
+      .where('parentUid', isEqualTo: _uid)
+      .snapshots();
+}
 }
